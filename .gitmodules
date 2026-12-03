@@ -1,0 +1,12 @@
+[submodule "waveworks"]
+	path = Libraries/WaveWorks
+	url = https://github.com/NVIDIA-RTX/WaveWorks-Library.git
+[submodule "nvrhi"]
+	path = nvrhi
+	url = https://github.com/NVIDIA-RTX/NVRHI.git
+[submodule "External/glfw"]
+	path = External/glfw
+	url = https://github.com/glfw/glfw.git
+[submodule "External/imgui"]
+	path = External/imgui
+	url = https://github.com/ocornut/imgui.git

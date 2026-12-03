@@ -1,0 +1,10 @@
+# Build output
+/_build*/
+/build*/
+/out/
+
+# IDE
+/.vs/
+/.vscode/
+CMakeUserPresets.json
+*.user
